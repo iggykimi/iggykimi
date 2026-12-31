@@ -43,7 +43,7 @@ A planner for a game's base-building layer that turns a player's roster into a p
 **[Catalan → Spanish Kindle dictionary](https://github.com/iggykimi/catalan-spanish-kindle-dictionary)**<br>
 <sub>Python</sub>
 
-A free dictionary for Kindle e-readers: 54.5k headwords and about 1.1M inflected forms, so conjugated verbs and apostrophe contractions resolve to the right entry. A Python pipeline merges FreeDict, Softcatalà and Apertium, then verifies the binary format after every build; coverage is measured token by token on real books.
+A free dictionary for Kindle e-readers: 65.6k headwords and about 1.4M inflected forms, so conjugated verbs and apostrophe contractions resolve to the right entry. A Python pipeline merges FreeDict, Softcatalà and Apertium, then verifies the binary format after every build; coverage is measured token by token on real books.
 
 </td>
 </tr>
